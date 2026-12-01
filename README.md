@@ -1,72 +1,41 @@
 # SeaV2U LiDAR Preview
 
-SeaV2U is a simulated maritime perception dataset for cooperation between unmanned aerial vehicles (UAVs) and unmanned surface vehicles (USVs). This preview package contains one selected training sequence from each of seven scene identifiers. Each sequence includes 100 synchronized UAV–USV frame pairs, for a total of 700 frame pairs.
+SeaV2U is a simulated dataset for cooperative maritime perception using unmanned aerial vehicles (UAVs) and unmanned surface vehicles (USVs). This preview contains **seven training sequences, one per scene, with 100 synchronized UAV–USV frame pairs per sequence** (700 pairs in total).
 
-The dataset paper is currently being submitted. The complete dataset will be publicly released after the dataset paper is formally accepted.
+## Download
 
-## Preview contents
+Download the seven sequence ZIP files and `SHA256SUMS.txt` from the **Assets** section of the [v0.1-preview release](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.1-preview). The ZIP files total **742.81 MiB**.
 
-The preview provides paired UAV and USV LiDAR point clouds, platform and sensor poses, calibration metadata, timestamps, frame identifiers, and annotations. Cooperative annotations and the accompanying sequence metadata are retained. Camera images are not included; camera calibration metadata may still be present in the sequence folders.
+| Scene | Sequence | ZIP size (MiB) |
+| --- | --- | ---: |
+| channel | `channel_R01_a40_s6_t1000_Sun` | 107.88 |
+| lake | `lake_R01_a55_s6_t1200_Sun` | 106.77 |
+| port | `port_R01_a25_s6_t800_Sun` | 96.38 |
+| port1 | `port1_R01_a40_s6_t1700_Sun` | 142.65 |
+| port2 | `port2_R33_a25_s6_t2000_Sun` | 97.70 |
+| port3 | `port3_R61_a25_s6_t1000_Sun` | 93.65 |
+| seaislandpro | `seaislandpro_R01_a25_s6_t2000_Sun` | 97.79 |
 
-The sequences illustrate the data structure and cooperative sensing format. This package is a representative preview, not the complete HullCoop evaluation dataset. HullCoop training and inference code are not included.
+Exact sizes, frame counts, and SHA-256 checksums are listed in [manifest.json](manifest.json).
 
-| Scene identifier | Sequence | Partition | Synchronized frame pairs | ZIP size (MiB) |
-| --- | --- | --- | ---: | ---: |
-| channel | `channel_R01_a40_s6_t1000_Sun` | train | 100 | 107.88 |
-| lake | `lake_R01_a55_s6_t1200_Sun` | train | 100 | 106.77 |
-| port | `port_R01_a25_s6_t800_Sun` | train | 100 | 96.38 |
-| port1 | `port1_R01_a40_s6_t1700_Sun` | train | 100 | 142.65 |
-| port2 | `port2_R33_a25_s6_t2000_Sun` | train | 100 | 97.70 |
-| port3 | `port3_R61_a25_s6_t1000_Sun` | train | 100 | 93.65 |
-| seaislandpro | `seaislandpro_R01_a25_s6_t2000_Sun` | train | 100 | 97.79 |
-| **Total** | **7 sequences** | | **700** | **742.81** |
+## Contents and use
 
-Sizes refer to the seven released ZIP archives; 1 MiB = 1,048,576 bytes. Exact byte sizes and SHA-256 checksums are recorded in [manifest.json](manifest.json) and [manifest.csv](manifest.csv).
+Each ZIP extracts into its named sequence folder. It contains paired LiDAR point clouds, annotations, calibration, poses, and timestamps. Camera images are not included.
 
-## Data archives and repository files
+- `UAV/` and `USV/`: observations and pose records for each platform.
+- `cooperative/`: cooperative annotations and pose records.
+- `calibration/` and `timing/`: sensor calibration and timing information.
 
-The seven sequence ZIP archives and `SHA256SUMS.txt` are publicly available in the **Assets** section of the [v0.1-preview release](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.1-preview). Download the individual ZIP files from that release. The repository's automatically generated source-code ZIP is not the dataset download.
+Keep the internal folder structure unchanged. Machine-specific source paths in metadata have been normalized; scientific data values are preserved.
 
-The repository documentation consists of:
-
-- `README.md`: dataset scope, preview contents, and usage notes.
-- `manifest.json` and `manifest.csv`: sequence inventory, sizes, and checksums.
-- `SHA256SUMS.txt`: SHA-256 checksums for the seven ZIP files.
-- `sanitization_report.json`: metadata path-normalization record.
-
-The `zip_file` entries in the manifests, and the paths in `SHA256SUMS.txt`, describe the prepared local layout: `releases/<sequence>.zip`. On GitHub, the ZIP files are release assets rather than files committed to a `releases/` folder. To use these checksum paths directly, place downloaded ZIP files in a local folder named `releases` beside the manifest and checksum file.
-
-## Extract and inspect
-
-Each archive extracts into its named sequence folder. Keep the internal directory structure unchanged. The principal contents are:
-
-| Location within a sequence | Contents |
-| --- | --- |
-| `UAV/` | UAV observations and associated records |
-| `USV/` | USV observations and associated records |
-| `cooperative/` | Cooperative annotations and related records |
-| `calibration/` | Sensor calibration and configuration metadata |
-| `timing/` | Timing and processing records |
-| `meta.json`, `processing.json` | Sequence and preparation metadata |
-
-Some sequences also contain `qa/` summary records. Use the provided frame identifiers, timestamps, calibration, and poses when associating observations across platforms.
-
-To check one archive in PowerShell, run the following from the local package folder and compare the result with `manifest.json` or `SHA256SUMS.txt`:
-
-```powershell
-Get-FileHash -LiteralPath '.\releases\channel_R01_a40_s6_t1000_Sun.zip' -Algorithm SHA256
-```
-
-With a SHA-256 command-line utility, the complete prepared folder can be checked using:
+For checksum verification, place the downloaded ZIP files in a local `releases/` folder beside `SHA256SUMS.txt`, then run:
 
 ```text
 sha256sum -c SHA256SUMS.txt
 ```
 
-## Metadata preparation
+## Availability and contact
 
-Machine-specific absolute provenance paths were replaced with verified relative paths or neutral placeholders for source resources that are not distributed. Point clouds, calibration values, labels, coordinates, poses, timestamps, and frame identifiers were retained. The changes are documented in [sanitization_report.json](sanitization_report.json); original machine paths are not included in that report.
+The dataset paper is being submitted for publication. We plan to publicly release the complete SeaV2U dataset after formal acceptance of the dataset paper.
 
-## Contact
-
-Zhihong Xiao: `m202410534@xs.ustb.edu.cn`
+The SeaV2U data and HullCoop code used in the study are available on request from Zhihong Xiao: `m202410534@xs.ustb.edu.cn`.
