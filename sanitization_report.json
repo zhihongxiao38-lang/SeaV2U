@@ -1,0 +1,616 @@
+{
+  "description": "Only machine-specific absolute provenance paths were normalized. Scientific data, sensor calibration values, labels, coordinates, poses, timestamps, frame IDs, and existing usable relative references were retained. Relative resources are relative to the archive root. Original path values are deliberately excluded.",
+  "source_raw_note": "The undistributed source placeholder retains the sequence basename required by the preparation script.",
+  "total_replacements": 138,
+  "changes": [
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "calibration/cameras.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "calibration/cameras.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "calibration/lidars.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "calibration/lidars.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "meta.json",
+      "field": "active_binary",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "meta.json",
+      "field": "cache_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "meta.json",
+      "field": "source_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "meta.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "processing.json",
+      "field": "python",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "qa/sequence/qa_summary.json",
+      "field": "camera_box3d_qa_dir",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "qa/sequence/qa_summary.json",
+      "field": "labels_dir",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "qa/sequence/qa_summary.json",
+      "field": "out_dir",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "qa/sequence/qa_summary.json",
+      "field": "path",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 16
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "qa/sequence/qa_summary.json",
+      "field": "sequence",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "processed_out",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "calibration/cameras.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "calibration/cameras.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "calibration/lidars.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "calibration/lidars.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "meta.json",
+      "field": "active_binary",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "meta.json",
+      "field": "cache_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "meta.json",
+      "field": "source_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "meta.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "processing.json",
+      "field": "python",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "qa/sequence/qa_summary.json",
+      "field": "camera_box3d_qa_dir",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "qa/sequence/qa_summary.json",
+      "field": "labels_dir",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "qa/sequence/qa_summary.json",
+      "field": "out_dir",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "qa/sequence/qa_summary.json",
+      "field": "path",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 16
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "qa/sequence/qa_summary.json",
+      "field": "sequence",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "processed_out",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "file": "calibration/cameras.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "file": "calibration/cameras.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "file": "calibration/lidars.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "file": "calibration/lidars.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "file": "meta.json",
+      "field": "active_binary",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "file": "meta.json",
+      "field": "cache_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "file": "meta.json",
+      "field": "source_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "file": "meta.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "file": "processing.json",
+      "field": "python",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "processed_out",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "file": "calibration/cameras.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "file": "calibration/cameras.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "file": "calibration/lidars.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "file": "calibration/lidars.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "file": "meta.json",
+      "field": "active_binary",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "file": "meta.json",
+      "field": "cache_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "file": "meta.json",
+      "field": "source_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "file": "meta.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "file": "processing.json",
+      "field": "python",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "processed_out",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "file": "calibration/cameras.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "file": "calibration/cameras.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "file": "calibration/lidars.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "file": "calibration/lidars.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "file": "meta.json",
+      "field": "active_binary",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "file": "meta.json",
+      "field": "cache_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "file": "meta.json",
+      "field": "source_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "file": "meta.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "file": "processing.json",
+      "field": "python",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "processed_out",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "file": "calibration/cameras.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "file": "calibration/cameras.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "file": "calibration/lidars.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "file": "calibration/lidars.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "file": "meta.json",
+      "field": "active_binary",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "file": "meta.json",
+      "field": "cache_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "file": "meta.json",
+      "field": "source_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "file": "meta.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "file": "processing.json",
+      "field": "python",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "processed_out",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "file": "calibration/cameras.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "file": "calibration/cameras.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "file": "calibration/lidars.json",
+      "field": "dataset_root",
+      "rule": "verified_archive_root_relative_path",
+      "count": 1
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "file": "calibration/lidars.json",
+      "field": "settings_source",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "file": "meta.json",
+      "field": "active_binary",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "file": "meta.json",
+      "field": "cache_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "file": "meta.json",
+      "field": "source_file",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 2
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "file": "meta.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "file": "processing.json",
+      "field": "python",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "processed_out",
+      "rule": "undistributed_source_or_machine_path",
+      "count": 1
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "file": "timing/preprocess_summary.json",
+      "field": "source_raw",
+      "rule": "undistributed_raw_source_with_sequence_basename",
+      "count": 1
+    }
+  ]
+}
