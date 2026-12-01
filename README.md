@@ -21,11 +21,11 @@ The sequences illustrate the data structure and cooperative sensing format. This
 | seaislandpro | `seaislandpro_R01_a25_s6_t2000_Sun` | train | 100 | 97.79 |
 | **Total** | **7 sequences** | | **700** | **742.81** |
 
-Sizes refer to the seven prepared ZIP archives; 1 MiB = 1,048,576 bytes. Exact byte sizes and SHA-256 checksums are recorded in [manifest.json](manifest.json) and [manifest.csv](manifest.csv).
+Sizes refer to the seven released ZIP archives; 1 MiB = 1,048,576 bytes. Exact byte sizes and SHA-256 checksums are recorded in [manifest.json](manifest.json) and [manifest.csv](manifest.csv).
 
 ## Data archives and repository files
 
-The seven sequence ZIP archives are prepared for the **Assets** section of the `v0.1-preview` GitHub release. After that release is published, download the individual ZIP files from **Releases**, together with `SHA256SUMS.txt`. The repository's automatically generated source-code ZIP is not the dataset download.
+The seven sequence ZIP archives and `SHA256SUMS.txt` are publicly available in the **Assets** section of the [v0.1-preview release](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.1-preview). Download the individual ZIP files from that release. The repository's automatically generated source-code ZIP is not the dataset download.
 
 The repository documentation consists of:
 
