@@ -1,4 +1,16 @@
-# SeaV2U LiDAR Preview
+# SeaV2U: A Multimodal Simulation Dataset and Benchmark for Cooperative UAV–USV Perception
+
+SeaV2U is a simulated dataset and benchmark for cooperative maritime perception using unmanned aerial vehicles (UAVs) and unmanned surface vehicles (USVs).
+
+## Preview releases
+
+[Multimodal Preview (v0.2-preview)](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.2-preview) — LiDAR with synchronized RGB views, instance masks, and 2D annotations. [Documentation](previews/v0.2-preview/README.md).
+
+[LiDAR Preview (v0.1-preview)](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.1-preview) — the original LiDAR preview.
+
+The two previews contain the same observations and use different splits; do not count them as independent data.
+
+## SeaV2U LiDAR Preview
 
 SeaV2U is a simulated dataset for cooperative maritime perception using unmanned aerial vehicles (UAVs) and unmanned surface vehicles (USVs). This preview contains **seven training sequences, one per scene, with 100 synchronized UAV–USV frame pairs per sequence** (700 pairs in total).
 
