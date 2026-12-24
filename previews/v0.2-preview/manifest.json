@@ -1,0 +1,182 @@
+{
+  "release": "v0.2-preview",
+  "dataset": "SeaV2U",
+  "name": "SeaV2U Multimodal Preview",
+  "previous_release": "v0.1-preview",
+  "purpose": "Preview of seven benchmark sequences. The split field follows the SeaV2U dataset benchmark (split_v1).",
+  "totals": {
+    "sequences": 7,
+    "time_steps": 700,
+    "rgb_images": 2800,
+    "instance_masks": 2800,
+    "lidar_clouds": 1400,
+    "data_files": 12670,
+    "qa_images": 7707,
+    "qa_summaries": 7,
+    "archive_bytes": 10180169203,
+    "extracted_bytes": 14459732111
+  },
+  "sequences": [
+    {
+      "sequence": "channel_R01_a40_s6_t1000_Sun",
+      "scene_id": "channel",
+      "scene": "Canal",
+      "benchmark_split": "test",
+      "time_steps": 100,
+      "frame_id_first": "000000",
+      "frame_id_last": "000099",
+      "data": {
+        "filename": "channel_R01_a40_s6_t1000_Sun_data.zip",
+        "bytes": 570883119,
+        "uncompressed_bytes": 811636698,
+        "sha256": "c2e7a224b38c1cbce703ef602ea2686a41be66ba8eeddbadcd15fc034cac4c31",
+        "files": 1810
+      },
+      "qa": {
+        "filename": "channel_R01_a40_s6_t1000_Sun_qa.zip",
+        "bytes": 790850134,
+        "uncompressed_bytes": 790810062,
+        "sha256": "e523a45963a5133a94a6650a1587cb2b5423fafce245f0da1722a25660071ce1",
+        "files": 1102
+      }
+    },
+    {
+      "sequence": "lake_R01_a55_s6_t1200_Sun",
+      "scene_id": "lake",
+      "scene": "Lake",
+      "benchmark_split": "val",
+      "time_steps": 100,
+      "frame_id_first": "000000",
+      "frame_id_last": "000099",
+      "data": {
+        "filename": "lake_R01_a55_s6_t1200_Sun_data.zip",
+        "bytes": 493180296,
+        "uncompressed_bytes": 736759196,
+        "sha256": "93fb9d22c20654e56fec0b6a99d9fef50899c9b39448a5ede725d23449930cab",
+        "files": 1810
+      },
+      "qa": {
+        "filename": "lake_R01_a55_s6_t1200_Sun_qa.zip",
+        "bytes": 652012433,
+        "uncompressed_bytes": 652028863,
+        "sha256": "44dbb1d77bd064decd3e2a3c559e8f13ba4d27925f01b3c09f34dc649884efb4",
+        "files": 1102
+      }
+    },
+    {
+      "sequence": "port_R01_a25_s6_t800_Sun",
+      "scene_id": "port",
+      "scene": "Port",
+      "benchmark_split": "train",
+      "time_steps": 100,
+      "frame_id_first": "000000",
+      "frame_id_last": "000099",
+      "data": {
+        "filename": "port_R01_a25_s6_t800_Sun_data.zip",
+        "bytes": 454339996,
+        "uncompressed_bytes": 634899377,
+        "sha256": "e0df82949d662f9c529d228255caace6e5aaa1c3351f9981df966f23c3804b13",
+        "files": 1810
+      },
+      "qa": {
+        "filename": "port_R01_a25_s6_t800_Sun_qa.zip",
+        "bytes": 602333573,
+        "uncompressed_bytes": 602310416,
+        "sha256": "95beec678f742d06e1b9b715a01058e1e7140d8ac0ecdb4a487e51072dd60d43",
+        "files": 1102
+      }
+    },
+    {
+      "sequence": "port1_R01_a40_s6_t1700_Sun",
+      "scene_id": "port1",
+      "scene": "Container terminal",
+      "benchmark_split": "test",
+      "time_steps": 100,
+      "frame_id_first": "000000",
+      "frame_id_last": "000099",
+      "data": {
+        "filename": "port1_R01_a40_s6_t1700_Sun_data.zip",
+        "bytes": 738281190,
+        "uncompressed_bytes": 1856338223,
+        "sha256": "fe6dcfcb98373fe31a275bfd6c63031ea92100ec69f042817892cf3248f0b1db",
+        "files": 1810
+      },
+      "qa": {
+        "filename": "port1_R01_a40_s6_t1700_Sun_qa.zip",
+        "bytes": 1049554983,
+        "uncompressed_bytes": 1049573300,
+        "sha256": "317cb60dc38ecdcc0399ab9ee3339f3cad5f9567afa689f501548b5fcaf552b2",
+        "files": 1102
+      }
+    },
+    {
+      "sequence": "port2_R33_a25_s6_t2000_Sun",
+      "scene_id": "port2",
+      "scene": "Sea bridge",
+      "benchmark_split": "train",
+      "time_steps": 100,
+      "frame_id_first": "000000",
+      "frame_id_last": "000099",
+      "data": {
+        "filename": "port2_R33_a25_s6_t2000_Sun_data.zip",
+        "bytes": 596210460,
+        "uncompressed_bytes": 1730416086,
+        "sha256": "02a9eb5afb398d2011a2bf7949d72a822f9b779b5d59740bbb5a135e475780c8",
+        "files": 1810
+      },
+      "qa": {
+        "filename": "port2_R33_a25_s6_t2000_Sun_qa.zip",
+        "bytes": 864089550,
+        "uncompressed_bytes": 864081497,
+        "sha256": "f4874e52ea81758c7a9b3cea383672d302d090f662471561d6417afd2a3dd832",
+        "files": 1102
+      }
+    },
+    {
+      "sequence": "port3_R61_a25_s6_t1000_Sun",
+      "scene_id": "port3",
+      "scene": "Offshore wind farm",
+      "benchmark_split": "train",
+      "time_steps": 100,
+      "frame_id_first": "000000",
+      "frame_id_last": "000099",
+      "data": {
+        "filename": "port3_R61_a25_s6_t1000_Sun_data.zip",
+        "bytes": 671263416,
+        "uncompressed_bytes": 1798664006,
+        "sha256": "e0bc3d13ee43772f23e36b25fa2f3bcb685b2c5de6c9aeb1af0dab9d0dfe55f3",
+        "files": 1810
+      },
+      "qa": {
+        "filename": "port3_R61_a25_s6_t1000_Sun_qa.zip",
+        "bytes": 1018963268,
+        "uncompressed_bytes": 1018913159,
+        "sha256": "df0b334fe9b290ec0b6c82a3ffab1a13ecb3e3579e89e1e82c4de4e6569a7ddc",
+        "files": 1102
+      }
+    },
+    {
+      "sequence": "seaislandpro_R01_a25_s6_t2000_Sun",
+      "scene_id": "seaislandpro",
+      "scene": "Island",
+      "benchmark_split": "val",
+      "time_steps": 100,
+      "frame_id_first": "000000",
+      "frame_id_last": "000099",
+      "data": {
+        "filename": "seaislandpro_R01_a25_s6_t2000_Sun_data.zip",
+        "bytes": 674330681,
+        "uncompressed_bytes": 909421329,
+        "sha256": "7136db6936b36e5dae25cddf01c46367ecfaa12b357ebc333de4e7c5a8dda340",
+        "files": 1810
+      },
+      "qa": {
+        "filename": "seaislandpro_R01_a25_s6_t2000_Sun_qa.zip",
+        "bytes": 1003876104,
+        "uncompressed_bytes": 1003879899,
+        "sha256": "d53c1156714fdff7f10ab0b6676aef9da42acb52068fea7a30146eb0f2bc5664",
+        "files": 1102
+      }
+    }
+  ]
+}
