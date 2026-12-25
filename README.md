@@ -1,53 +1,66 @@
 # SeaV2U: A Multimodal Simulation Dataset and Benchmark for Cooperative UAV–USV Perception
 
-SeaV2U is a simulated dataset and benchmark for cooperative maritime perception using unmanned aerial vehicles (UAVs) and unmanned surface vehicles (USVs).
+SeaV2U is a simulated maritime perception dataset comprising
+84 sequences across seven maritime scenes. It provides synchronized
+observations from an unmanned surface vehicle (USV) and an unmanned
+aerial vehicle (UAV), including RGB images, instance masks, LiDAR
+point clouds, platform poses, sensor calibration and vessel annotations.
 
-## Preview releases
+The dataset supports 2D object detection, instance segmentation,
+monocular and LiDAR-based 3D detection, multimodal fusion and
+cooperative 3D detection.
 
-[Multimodal Preview (v0.2-preview)](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.2-preview) — LiDAR with synchronized RGB views, instance masks, and 2D annotations. [Documentation](previews/v0.2-preview/README.md).
+## Public releases
 
-[LiDAR Preview (v0.1-preview)](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.1-preview) — the original LiDAR preview.
+| Release | Contents | Sequences | Paired frames |
+|---|---|---:|---:|
+| [v0.2-preview](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.2-preview) | Multimodal data and annotation visualizations | 7 | 700 |
+| [v0.1-preview](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.1-preview) | LiDAR data and annotations | 7 | 700 |
 
-The two previews contain the same observations and use different splits; do not count them as independent data.
+Both releases cover the same seven sequences and 700 paired
+time steps. The multimodal preview adds RGB images, instance
+masks, 2D annotations and visualizations.
 
-## SeaV2U LiDAR Preview
+## Multimodal preview
 
-SeaV2U is a simulated dataset for cooperative maritime perception using unmanned aerial vehicles (UAVs) and unmanned surface vehicles (USVs). This preview contains **seven training sequences, one per scene, with 100 synchronized UAV–USV frame pairs per sequence** (700 pairs in total).
+The multimodal preview contains one sequence from each scene,
+with 100 paired time steps per sequence.
 
-## Download
+- 2,800 RGB images
+- 2,800 instance masks
+- 1,400 LiDAR point clouds
+- 2D and 3D vessel annotations
+- Platform poses, calibration and timestamps
 
-Download the seven sequence ZIP files and `SHA256SUMS.txt` from the **Assets** section of the [v0.1-preview release](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.1-preview). The ZIP files total **742.81 MiB**.
+Download the data and optional QA archives from the
+[v0.2-preview release](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.2-preview).
 
-| Scene | Sequence | ZIP size (MiB) |
-| --- | --- | ---: |
-| channel | `channel_R01_a40_s6_t1000_Sun` | 107.88 |
-| lake | `lake_R01_a55_s6_t1200_Sun` | 106.77 |
-| port | `port_R01_a25_s6_t800_Sun` | 96.38 |
-| port1 | `port1_R01_a40_s6_t1700_Sun` | 142.65 |
-| port2 | `port2_R33_a25_s6_t2000_Sun` | 97.70 |
-| port3 | `port3_R61_a25_s6_t1000_Sun` | 93.65 |
-| seaislandpro | `seaislandpro_R01_a25_s6_t2000_Sun` | 97.79 |
+### Documentation
 
-Exact sizes, frame counts, and SHA-256 checksums are listed in [manifest.json](manifest.json).
+- [Dataset overview](previews/v0.2-preview/README.md)
+- [Data format](previews/v0.2-preview/docs/DATA_FORMAT.md)
+- [Coordinates and calibration](previews/v0.2-preview/docs/COORDINATES.md)
+- [Annotations](previews/v0.2-preview/docs/ANNOTATIONS.md)
+- [Quality assurance](previews/v0.2-preview/docs/QUALITY_ASSURANCE.md)
 
-## Contents and use
+## LiDAR preview
 
-Each ZIP extracts into its named sequence folder. It contains paired LiDAR point clouds, annotations, calibration, poses, and timestamps. Camera images are not included.
+The original LiDAR preview remains available for earlier studies.
 
-- `UAV/` and `USV/`: observations and pose records for each platform.
-- `cooperative/`: cooperative annotations and pose records.
-- `calibration/` and `timing/`: sensor calibration and timing information.
+- [Download v0.1-preview](https://github.com/zhihongxiao38-lang/SeaV2U/releases/tag/v0.1-preview)
+- [Sequence manifest](manifest.json)
+- [SHA-256 checksums](SHA256SUMS.txt)
 
-Keep the internal folder structure unchanged. Machine-specific source paths in metadata have been normalized; scientific data values are preserved.
+## Data availability
 
-For checksum verification, place the downloaded ZIP files in a local `releases/` folder beside `SHA256SUMS.txt`, then run:
+The complete SeaV2U dataset will be publicly released upon
+acceptance of the dataset paper.
 
-```text
-sha256sum -c SHA256SUMS.txt
-```
+The SeaV2U data and code used in the HullCoop study are
+available from the author upon request.
 
-## Availability and contact
+## Contact
 
-The dataset paper is being submitted for publication. We plan to publicly release the complete SeaV2U dataset after formal acceptance of the dataset paper.
-
-The SeaV2U data and HullCoop code used in the study are available on request from Zhihong Xiao: `m202410534@xs.ustb.edu.cn`.
+Zhihong Xiao
+University of Science and Technology Beijing
+m202410534@xs.ustb.edu.cn
