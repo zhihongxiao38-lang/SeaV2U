@@ -42,6 +42,8 @@ Download the data and optional QA archives from the
 - [Coordinates and calibration](previews/v0.2-preview/docs/COORDINATES.md)
 - [Annotations](previews/v0.2-preview/docs/ANNOTATIONS.md)
 - [Quality assurance](previews/v0.2-preview/docs/QUALITY_ASSURANCE.md)
+- [Sequence manifest](previews/v0.2-preview/manifest.json)
+- [SHA-256 checksums](previews/v0.2-preview/SHA256SUMS.txt)
 
 ## LiDAR preview
 
